@@ -14,6 +14,11 @@ public record CreateOrderRequest(
 
         @Valid
         @NotNull(message = "Items are required")
-        List<OrderItemRequest> items
+        List<OrderItemRequest> items,
+
+        String couponCode
 ) {
+    public CreateOrderRequest(Long userId, Long restaurantId, List<OrderItemRequest> items) {
+        this(userId, restaurantId, items, null);
+    }
 }
