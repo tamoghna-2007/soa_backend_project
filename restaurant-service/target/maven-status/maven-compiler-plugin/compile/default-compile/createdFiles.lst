@@ -1,0 +1,15 @@
+com\cravedash\restaurant\dto\MenuItemRequest.class
+com\cravedash\restaurant\dto\MenuItemResponse.class
+com\cravedash\restaurant\repository\RestaurantRepository.class
+com\cravedash\restaurant\controller\RestaurantController.class
+com\cravedash\restaurant\repository\MenuItemRepository.class
+com\cravedash\restaurant\dto\RestaurantResponse.class
+com\cravedash\restaurant\exception\ResourceNotFoundException.class
+com\cravedash\restaurant\dto\RestaurantRequest.class
+com\cravedash\restaurant\RestaurantServiceApplication.class
+com\cravedash\restaurant\ServletInitializer.class
+com\cravedash\restaurant\exception\GlobalExceptionHandler.class
+com\cravedash\restaurant\model\Restaurant.class
+com\cravedash\restaurant\exception\BadRequestException.class
+com\cravedash\restaurant\service\RestaurantService.class
+com\cravedash\restaurant\model\MenuItem.class
