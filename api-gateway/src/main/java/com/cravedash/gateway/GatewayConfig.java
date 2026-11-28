@@ -53,4 +53,25 @@ public class GatewayConfig {
                 .filter(lb("order-service"))
                 .build();
     }
+
+    @Bean
+    public RouterFunction<ServerResponse> couponServiceRoute() {
+        return route("order-coupons")
+                .GET("/api/coupons/**", HandlerFunctions.http())
+                .POST("/api/coupons/**", HandlerFunctions.http())
+                .PUT("/api/coupons/**", HandlerFunctions.http())
+                .DELETE("/api/coupons/**", HandlerFunctions.http())
+                .filter(lb("order-service"))
+                .build();
+    }
+
+    @Bean
+    public RouterFunction<ServerResponse> notificationServiceRoute() {
+        return route("notification-service")
+                .GET("/api/notifications/**", HandlerFunctions.http())
+                .POST("/api/notifications/**", HandlerFunctions.http())
+                .PUT("/api/notifications/**", HandlerFunctions.http())
+                .filter(lb("notification-service"))
+                .build();
+    }
 }
